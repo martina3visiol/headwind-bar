@@ -14,12 +14,9 @@ struct ControlPanel: View {
         ScrollView {
           VStack(alignment: .leading, spacing: 16) {
             HStack(spacing: 10) {
-                Image(systemName: "fanblades.fill")
-                    .font(.system(size: 28)).foregroundStyle(.tint)
-                VStack(alignment: .leading, spacing: 3) {
-                    Text("Headwind Bar").font(.headline)
-                    Text("WAHOO KICKR HEADWIND").font(.caption2).foregroundStyle(.secondary)
-                }
+                Image(nsImage: HeadwindIcon.panelImage())
+                    .accessibilityHidden(true)
+                Text("KICKR HEADWIND").font(.headline)
                 Spacer()
                 Circle().fill(fan.ready ? Color.green : Color.secondary.opacity(0.5)).frame(width: 8, height: 8)
             }
@@ -118,8 +115,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         }
         item = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
         if let button = item.button {
-            button.image = NSImage(systemSymbolName: "fanblades", accessibilityDescription: "Headwind Bar")
-            button.image?.isTemplate = true
+            button.image = HeadwindIcon.menuBarImage()
             button.target = self
             button.action = #selector(togglePanel)
             button.toolTip = "Headwind Bar — fan control"

@@ -2,19 +2,21 @@
 
 Headwind Bar is an unofficial macOS menu bar controller for the Wahoo KICKR HEADWIND fan. Set airflow from Off to 100%, adjust it with global shortcuts, and see the requested speed and feedback from the fan in a translucent overlay.
 
-**Version 1.2 beta.** Requires an Apple Silicon Mac, Bluetooth, and a Wahoo KICKR HEADWIND. The build targets macOS 13 or later. Runtime testing has been on macOS 27.2.1. Headwind Bar is independent of Wahoo.
+**Version 1.2 beta 2.** Requires an Apple Silicon Mac, Bluetooth, and a Wahoo KICKR HEADWIND. The build targets macOS 13 or later. Runtime testing has been on macOS 27.2.1. Headwind Bar is independent of Wahoo.
 
 ## Screenshots
 
-| Connected fan | Searching for the fan | Speed overlay |
-| :---: | :---: | :---: |
-| [![Headwind Bar controls with the fan connected](docs/screenshots/headwind-connected.jpg)](https://github.com/martina3visiol/headwind-bar/releases/download/v1.2.0-beta/headwind-connected.png) | [![Headwind Bar searching for the fan on the first attempt](docs/screenshots/headwind-searching.jpg)](https://github.com/martina3visiol/headwind-bar/releases/download/v1.2.0-beta/headwind-searching.png) | [![Headwind Bar overlay showing the fan confirmed at 40 percent](docs/screenshots/headwind-speed-toast.jpg)](https://github.com/martina3visiol/headwind-bar/releases/download/v1.2.0-beta/headwind-speed-toast.png) |
+[![KICKR HEADWIND controls with the fan connected at 50 percent over Zwift](docs/screenshots/panel-connected-full.jpg)](docs/screenshots/panel-connected-full.jpg)
+
+| Speed overlay at 44% | Speed overlay at 64% |
+| :---: | :---: |
+| [![Fan-confirmed 44 percent speed over Zwift](docs/screenshots/toast-44-percent-full.jpg)](docs/screenshots/toast-44-percent-full.jpg) | [![Fan-confirmed 64 percent speed over Zwift](docs/screenshots/toast-64-percent-full.jpg)](docs/screenshots/toast-64-percent-full.jpg) |
 
 ## Install on your Mac
 
 ### Install from a DMG
 
-Download **HeadwindBar-1.2-beta-arm64.dmg** under **Assets** on the [GitHub Releases page](https://github.com/martina3visiol/headwind-bar/releases). Open the disk image, drag **Headwind Bar.app** onto the **Applications** shortcut, and launch the app from Applications. You can eject the disk image after copying the app. The DMG contains the compiled app and requires no build tools.
+Download [HeadwindBar-1.2-beta.2-arm64.dmg](https://github.com/martina3visiol/headwind-bar/releases/download/v1.2.0-beta.2/HeadwindBar-1.2-beta.2-arm64.dmg). Open the disk image, drag **Headwind Bar.app** onto the **Applications** shortcut, and launch the app from Applications. You can eject the disk image after copying the app. The DMG contains the compiled app and requires no build tools.
 
 ### First launch and Gatekeeper
 

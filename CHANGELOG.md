@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2 beta 2
+
+- Add a KICKR HEADWIND silhouette for the app icon and menu bar.
+- Show a white silhouette and the KICKR HEADWIND title in the control panel.
+- Add full-screen examples of the controls and fan-confirmed speed overlay in Zwift.
+
 ## 1.2 beta
 
 - Start idle and begin Bluetooth discovery when the user requests it.
