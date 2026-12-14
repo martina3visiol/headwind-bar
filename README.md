@@ -4,6 +4,12 @@ Headwind Bar is an unofficial macOS menu bar controller for the Wahoo KICKR HEAD
 
 **Version 1.2 beta.** Requires an Apple Silicon Mac, Bluetooth, and a Wahoo KICKR HEADWIND. The build targets macOS 13 or later. Runtime testing has been on macOS 27.2.1. Headwind Bar is independent of Wahoo.
 
+## Screenshots
+
+| Connected fan | Searching for the fan | Speed overlay |
+| :---: | :---: | :---: |
+| [![Headwind Bar controls with the fan connected](docs/screenshots/headwind-connected.jpg)](https://github.com/martina3visiol/headwind-bar/releases/download/v1.2.0-beta/headwind-connected.png) | [![Headwind Bar searching for the fan on the first attempt](docs/screenshots/headwind-searching.jpg)](https://github.com/martina3visiol/headwind-bar/releases/download/v1.2.0-beta/headwind-searching.png) | [![Headwind Bar overlay showing the fan confirmed at 40 percent](docs/screenshots/headwind-speed-toast.jpg)](https://github.com/martina3visiol/headwind-bar/releases/download/v1.2.0-beta/headwind-speed-toast.png) |
+
 ## Install on your Mac
 
 ### Install from a DMG
