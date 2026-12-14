@@ -1,4 +1,4 @@
-# Headwind Bar
+# KICKR Headwind Bar
 
 Headwind Bar is an unofficial macOS menu bar controller for the Wahoo KICKR HEADWIND fan. Set airflow from Off to 100%, adjust it with global shortcuts, and see the requested speed and feedback from the fan in a translucent overlay.
 
@@ -16,7 +16,7 @@ Headwind Bar is an unofficial macOS menu bar controller for the Wahoo KICKR HEAD
 
 ### Install from a DMG
 
-Download [HeadwindBar-1.2-beta.2-arm64.dmg](https://github.com/martina3visiol/headwind-bar/releases/download/v1.2.0-beta.2/HeadwindBar-1.2-beta.2-arm64.dmg). Open the disk image, drag **Headwind Bar.app** onto the **Applications** shortcut, and launch the app from Applications. You can eject the disk image after copying the app. The DMG contains the compiled app and requires no build tools.
+Download [HeadwindBar-1.2-beta.2-arm64.dmg](https://github.com/martina3visiol/kickr-headwind-bar/releases/download/v1.2.0-beta.2/HeadwindBar-1.2-beta.2-arm64.dmg). Open the disk image, drag **Headwind Bar.app** onto the **Applications** shortcut, and launch the app from Applications. You can eject the disk image after copying the app. The DMG contains the compiled app and requires no build tools.
 
 ### First launch and Gatekeeper
 
@@ -31,8 +31,8 @@ Use this option if the release has no DMG or if you prefer to compile the app yo
 Install Apple's Command Line Tools with `xcode-select --install` if needed. The build was tested with Swift 6.4.2 and uses only Apple frameworks.
 
 ```sh
-git clone https://github.com/martina3visiol/headwind-bar.git
-cd headwind-bar
+git clone https://github.com/martina3visiol/kickr-headwind-bar.git
+cd kickr-headwind-bar
 bash test.sh
 bash build.sh
 ```
